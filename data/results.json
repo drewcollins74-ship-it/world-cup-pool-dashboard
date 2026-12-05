@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:55:23.695794+00:00",
+  "generatedAt": "2026-12-05T20:28:07.126223+00:00",
   "source": "Wikipedia",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
   "league": "wikipedia",
@@ -2845,39 +2845,6 @@
     },
     {
       "fixture": {
-        "date": "2026-07-18T21:00:00+00:00",
-        "status": {
-          "short": "FT"
-        },
-        "round": "Third Place",
-        "source": "Wikipedia",
-        "winner": "England",
-        "venue": {
-          "name": "Hard Rock Stadium, Miami Gardens",
-          "city": null
-        }
-      },
-      "league": {
-        "id": "wikipedia",
-        "name": "FIFA World Cup",
-        "season": 2026,
-        "round": "Third Place"
-      },
-      "teams": {
-        "home": {
-          "name": "France"
-        },
-        "away": {
-          "name": "England"
-        }
-      },
-      "goals": {
-        "home": 4,
-        "away": 6
-      }
-    },
-    {
-      "fixture": {
         "date": "2026-06-28T19:00:00+00:00",
         "status": {
           "short": "FT"
@@ -3588,7 +3555,7 @@
     ]
   },
   "api": {
-    "results": 103,
+    "results": 102,
     "errors": null
   }
 }
